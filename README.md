@@ -14,7 +14,7 @@
 
 > *Every Leonida story needs someone waiting at home.*
 >
-> A dog riding shotgun. A cat on the porch. A panther, if that's who you are.
+> A dog riding shotgun. A cat on the porch. A black-market panther in the penthouse, because nothing says self-made like ignoring state wildlife laws.
 > Call them, give orders and pick their coat from a **PETS** tab on the game's own weapon wheel. **No menus. No trainer.**
 
 **[Download the latest release](../../releases/latest)**
