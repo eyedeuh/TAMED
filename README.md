@@ -61,13 +61,13 @@
 
 <div align="center">
 
-## SCREENSHOTS
+## SHOWCASE
 
 <img src="images/showcase.jpg" width="90%" alt="The PETS tab: commands, and picking an animal by class">
 
 <img src="images/ride-along.jpg" width="90%" alt="A German Shepherd riding shotgun">
 
-## IN MOTION
+## IN GAME
 
 <img src="images/wheel-commands.gif" width="40%" alt="Giving commands from the PETS tab"> <img src="images/wheel-pet-options.gif" width="40%" alt="Pet Options on the PETS tab">
 
