@@ -12,8 +12,6 @@
 ![Tested on](https://img.shields.io/badge/tested%20on-Vodka%201.4.2-1b1b20?style=for-the-badge&labelColor=555555)
 ![ViceHook](https://img.shields.io/badge/needs-ViceHook-1b1b20?style=for-the-badge&labelColor=555555)
 
-> *Every Leonida story needs someone waiting at home.*
->
 > A dog riding shotgun. A cat on the porch. A black-market panther in the penthouse, because nothing says self-made like ignoring state wildlife laws.
 > Call them, give orders and pick their coat from a **PETS** tab on the game's own weapon wheel. **No menus. No trainer.**
 
