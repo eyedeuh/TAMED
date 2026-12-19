@@ -12,7 +12,7 @@
 ![Tested on](https://img.shields.io/badge/tested%20on-Vodka%201.4.2-1b1b20?style=for-the-badge&labelColor=555555)
 ![ViceHook](https://img.shields.io/badge/needs-ViceHook-1b1b20?style=for-the-badge&labelColor=555555)
 
-> A dog riding shotgun. A cat on the porch. A black-market panther in the penthouse, because nothing says self-made like ignoring state wildlife laws.
+> A dog riding shotgun, a cat on the porch or a panther in the penthouse. Nothing says self made like ignoring state wildlife laws.
 > Call them, give orders and pick their coat from a **PETS** tab on the game's own weapon wheel. **No menus. No trainer.**
 
 **[Download the latest release](../../releases/latest)**
