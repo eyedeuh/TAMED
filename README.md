@@ -4,12 +4,12 @@
 
 # TAMED
 
-![Release](https://img.shields.io/badge/release-v0.7.34%20beta-ff5fa2?style=for-the-badge&labelColor=555555)
+![Release](https://img.shields.io/badge/release-v0.7.43%20beta-ff5fa2?style=for-the-badge&labelColor=555555)
 ![License](https://img.shields.io/badge/license-all%20rights%20reserved-8a2be2?style=for-the-badge&labelColor=555555)
 ![Story mode](https://img.shields.io/badge/story%20mode-only-1b1b20?style=for-the-badge&labelColor=555555)
 
 ![GTA VI](https://img.shields.io/badge/GTA%20VI-1.0.2.1-1b1b20?style=for-the-badge&labelColor=555555)
-![Tested on](https://img.shields.io/badge/tested%20on-Vodka%201.4.2-1b1b20?style=for-the-badge&labelColor=555555)
+![Tested on](https://img.shields.io/badge/tested%20on-Vodka%201.4.2%20%7C%201.5.0--pre.1-1b1b20?style=for-the-badge&labelColor=555555)
 ![ViceHook](https://img.shields.io/badge/needs-ViceHook-1b1b20?style=for-the-badge&labelColor=555555)
 
 > A dog riding shotgun, a cat on the porch or a panther in the penthouse. Nothing says self made like ignoring state wildlife laws.
@@ -27,13 +27,16 @@
 
 <div align="center">
 
-## WHAT'S NEW IN 0.7.34
+## WHAT'S NEW IN 0.7.43
 
 </div>
 
-✣ **Map marker:** your pet shows on the map with its own name, and the marker hides while you're in a car  
-✣ **Has your back:** on foot, your pet attacks anyone fighting you  
-✣ **The game's own sounds:** selecting on the PETS tab plays the wheel's own select sound  
+✣ **Right count on Dogs:** the Animal page shows the right breed count for Dogs as soon as it opens, not 1 / 1  
+✣ **Plays nice with Modmee:** TAMED no longer stops Modmee's character editor (F5) or other mods that check the same part of the game. Its wheel hook now only switches on while the weapon wheel is open  
+✣ **Smoother PETS tab:** no more flashing, and the wheel no longer sticks on the Items tab  
+✣ **Name your pet:** a new Name tile in Pet Options, no command file needed  
+✣ **PETS tab on keyboard:** the tab follows the game's own next and previous wheel keys, so keyboard players get PETS too  
+✣ **Never on you:** after a fight your pet calms down right away and can't turn on you  
 
 ---
 
@@ -50,7 +53,7 @@
 ✣ **Coats:** each breed keeps the coat you pick for it, or let the game pick a new one each time.  
 ✣ **Ride along:** your pet jumps in when you drive off and takes a free seat.  
 ✣ **Protected:** your pet can't be hurt, unless you turn that off.  
-✣ **Your pet's name:** shown on the wheel, on the map and in the game's own notifications.  
+✣ **Your pet's name:** set it from the Name tile in Pet Options. It shows on the wheel, on the map and in the game's own notifications.  
 ✣ **On your map:** a marker follows your pet with its name on it, and hides while you're driving.  
 ✣ **Has your back:** in a fight, your pet goes after anyone who comes at you.  
 ✣ **Plays nice:** runs on its own, and shares the wheel with other mods that add their own tabs.
@@ -84,7 +87,7 @@
 </div>
 
 ✣ GTA VI **1.0.2.1** on PC, with **ViceHook** loaded  
-✣ Tested on **Vodka 1.4.2**  
+✣ Tested on **Vodka 1.4.2** and **1.5.0-pre.1**  
 ✣ Does nothing on other game builds
 
 ---
