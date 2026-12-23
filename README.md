@@ -27,21 +27,6 @@
 
 <div align="center">
 
-## WHAT'S NEW IN 0.7.43
-
-</div>
-
-✣ **Right count on Dogs:** the Animal page shows the right breed count for Dogs as soon as it opens, not 1 / 1  
-✣ **Plays nice with Modmee:** TAMED no longer stops Modmee's character editor (F5) or other mods that check the same part of the game. Its wheel hook now only switches on while the weapon wheel is open  
-✣ **Smoother PETS tab:** no more flashing, and the wheel no longer sticks on the Items tab  
-✣ **Name your pet:** a new Name tile in Pet Options, no command file needed  
-✣ **PETS tab on keyboard:** the tab follows the game's own next and previous wheel keys, so keyboard players get PETS too  
-✣ **Never on you:** after a fight your pet calms down right away and can't turn on you  
-
----
-
-<div align="center">
-
 ## WHAT'S IN TAMED
 
 </div>
@@ -202,6 +187,8 @@ Full license text is in `LICENSE.md`.
 Do not re-upload, redistribute, or reuse any part of this mod without permission.
 
 TAMED is a single player mod. It includes no game files and is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
+
+My LibertyCity profile: [libertycity.net/user/eyedeuh](https://libertycity.net/user/eyedeuh/)
 
 **veil studios by eyedeuh**
 
