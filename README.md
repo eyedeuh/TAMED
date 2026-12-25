@@ -4,7 +4,7 @@
 
 # TAMED
 
-![Release](https://img.shields.io/badge/release-v0.7.43%20beta-ff5fa2?style=for-the-badge&labelColor=555555)
+![Release](https://img.shields.io/badge/release-v0.7.54%20beta-ff5fa2?style=for-the-badge&labelColor=555555)
 ![License](https://img.shields.io/badge/license-all%20rights%20reserved-8a2be2?style=for-the-badge&labelColor=555555)
 ![Story mode](https://img.shields.io/badge/story%20mode-only-1b1b20?style=for-the-badge&labelColor=555555)
 
@@ -27,12 +27,52 @@
 
 <div align="center">
 
+## WHAT'S NEW IN 0.7.54
+
+</div>
+
+✣ **Breeds switch with your own buttons:** TAMED now follows the wheel's own left and right action, so mouse buttons and custom keybinds step through breeds too. If yours still doesn't, send me your log  
+✣ **Adopt a stray:** aim at a stray dog or a feral cat while you don't have a pet out and the game's own prompt lets you adopt it. It keeps the coat it has  
+✣ **34 more animals:** 106 in all. New ones include stray dogs, a flamingo, a horse, a river otter, a bull and a few legendary animals  
+
+---
+
+<div align="center">
+
+## WHAT'S NEW IN 0.7.51
+
+</div>
+
+✣ **Breeds switch on every keyboard:** stepping through breeds on the Animal page no longer stops working after a while on keyboard  
+✣ **No more HDR flicker:** the PETS tile pictures are now the game's own, so opening PETS no longer knocks an HDR screen out of its mode  
+✣ **Cleaner wheel:** breed names switch cleanly and the PETS tab is a lot less glitchy  
+✣ **Crash fix:** fixed a crash at load on some setups  
+
+---
+
+<div align="center">
+
+## WHAT'S NEW IN 0.7.43
+
+</div>
+
+✣ **Plays nice with Modmee:** TAMED no longer stops Modmee's character editor (F5) or other mods that check the same part of the game. Its wheel hook now only switches on while the weapon wheel is open  
+✣ **Smoother PETS tab:** no more flashing, and the wheel no longer sticks on the Items tab  
+✣ **Name your pet:** a new Name tile in Pet Options, no command file needed  
+✣ **PETS tab on keyboard:** the tab follows the game's own next and previous wheel keys, so keyboard players get PETS too  
+✣ **Never on you:** after a fight your pet calms down right away and can't turn on you  
+
+---
+
+<div align="center">
+
 ## WHAT'S IN TAMED
 
 </div>
 
 ✣ **A PETS tab on the wheel:** right next to Weapons and Items. It looks, sounds and moves like the game's own tabs, with your own keybinds.  
-✣ **72 animals in 7 classes:** Dogs, Cats, Big Cats, Reptiles, Wild, Primates and Farm. Hover a class and press the wheel's previous and next buttons to flip through its breeds.  
+✣ **106 animals in 7 classes:** Dogs, Cats, Big Cats, Reptiles, Wild, Primates and Farm. Hover a class and press the wheel's previous and next buttons to flip through its breeds.  
+✣ **Adopt strays:** aim at a stray dog or a feral cat and make it yours.  
 ✣ **Commands:** Come, Stay, Sit, Fetch, Attack and Dismiss.  
 ✣ **Tricks:** Lie Down, Beg, Roll Over, Play, Howl, Hind Legs and Nap.  
 ✣ **Coats:** each breed keeps the coat you pick for it, or let the game pick a new one each time.  
@@ -73,6 +113,7 @@
 
 ✣ GTA VI **1.0.2.1** on PC, with **ViceHook** loaded  
 ✣ Tested on **Vodka 1.4.2** and **1.5.0-pre.1**  
+✣ **TAMED not loading at all?** Install Microsoft's [Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe)  
 ✣ Does nothing on other game builds
 
 ---
@@ -125,7 +166,7 @@
 
 </div>
 
-Everything lives in `mods\TAMED\settings.ini`. It's made the first time you play. Edit it with the game closed. `map_marker` and `defend` aren't in the file until you add them.
+Everything lives in `mods\TAMED\settings.ini`. It's made the first time you play. Edit it with the game closed. `map_marker`, `defend` and `adopt_strays` aren't in the file until you add them.
 
 | Setting | What it does | Default |
 | --- | --- | --- |
@@ -138,6 +179,7 @@ Everything lives in `mods\TAMED\settings.ini`. It's made the first time you play
 | `car_adjust` | Where your pet sits in a car: side, forward, up (meters) | `0, 0, 0` |
 | `map_marker` | Your pet's marker on the map (0 = off) | `1` |
 | `defend` | Your pet attacks anyone fighting you (0 = off) | `1` |
+| `adopt_strays` | The adopt prompt on strays (0 = off) | `1` |
 | `extra_sounds` | TAMED's own select and tab sounds instead of the game's | `0` |
 
 ✣ **Quick commands:** type one into `mods\TAMED\command.txt` and save. It runs within a second, game open. The list is at the top of the file (`name Shadow`, `coat 3`, `car up`...).
@@ -150,6 +192,8 @@ Everything lives in `mods\TAMED\settings.ini`. It's made the first time you play
 
 </div>
 
+✣ **No PETS tab on Vodka?** Open the launcher's Mods page and check that ViceHook and TAMED are both turned on in the profile you're using  
+✣ **Breed counter:** the number under a breed can be wrong when the Animal page first opens and only corrects once you switch breeds. I'm aware of it and working on a fix. Switching and spawning work fine.  
 ✣ **Other wheel mods:** a mod that takes over the whole weapon wheel without sharing it can hide the PETS tab.  
 ✣ **Other setups:** tested on Vodka 1.4.2 only.
 
